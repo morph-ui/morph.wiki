@@ -1,8 +1,9 @@
 ## Principles of morph?
 
-**1. Minimalism**
+### 1. Minimalism
 
-In order to create a minimal expression in the design and their features to increase efficiency
+We are using minimalism like a priority in order to create a minimal expression in the design and increase the efficiency
 
-**2. Shapes** 
-Morph use only a basic geometric shapes like square, circles, rhombus
+### 2. Shapes
+
+Morph use only a basic geometric shapes like square, circles, rhombus and their derived features
